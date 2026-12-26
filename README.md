@@ -1,17 +1,19 @@
 # Agile-Team-process
-MIni project for agile practical 
-this project is develiped as a part of an agile assignment to understand team
-collaboration and version control 
-## Team members 
--student A
--student B
--student C
+Mini project for Agile practical.
 
-##Tools used 
--Github
--Agile Board 
--markdown
+## Project Description
+This project is developed as part of an Agile practical assignment to understand team collaboration and version control.
 
-##Branching Strategy 
--Main: stable code
--Feature branches:individual feature
+## Team Members
+- Lalit Gawli
+- Vedant Kor
+- Virat
+
+## Tools Used
+- GitHub
+- Agile Board
+- Markdown
+
+## Branching Strategy
+- main: stable code
+- feature branches: individual features
